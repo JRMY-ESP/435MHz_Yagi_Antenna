@@ -10,7 +10,7 @@ This project focuses on the design, simulation, assembly, and chaterization of a
 ## Antenna Theory
 The Yagi-Uda antenna is directional antenna which consist of a single feed driven element typically a dipole or folded antenna. The driven element is the only element that is directly excited via a current or voltage source. The rest of the antenna is parasitic. 
 
-![alt text](image-2.png)
+![alt text](https://github.com/JRMY-ESP/435MHz_Yagi_Antenna/blob/bf9c63ed5ccc3550abffcef6945e9fe15db85092/Results/image-2.png)
 
 The reflector labled "R" is positioned behind the driven element, and is typically longer than the driven element. As a result, this creates an inductive resistance [1].
 The rest of the elements to the right are known as directors, typically directors are shorter than the resonant length. Directors encoruage wave propagation [1].
