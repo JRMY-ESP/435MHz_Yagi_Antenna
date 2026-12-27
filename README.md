@@ -46,7 +46,7 @@ The reference dimensions in the table 10.6 assumed an element diameter ratio of 
 The antenna was modeled using MATLAB Antenna Toolbox to evaluate the characteristics prior to the assembly [MATLAB source code](Code\Yagi_antenna_calc.m)
 
 ### Radiation Pattern
-![3d_Pattern](Plots\3d_Pattern.png)
+![image alt](https://github.com/JRMY-ESP/435MHz_Yagi_Antenna/blob/2f713a60622ee07aa368454bb1084e2eb61d2f49/Plots/3d_Pattern.png)
 
 ### Gain and Directivity
 ![Elevation_Pattern](Plots\Elevation_Pattern.png)
