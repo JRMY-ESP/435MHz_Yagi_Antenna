@@ -43,18 +43,17 @@ The reference dimensions in the table 10.6 assumed an element diameter ratio of 
 
 ## MATLAB Simulation
 
-The antenna was modeled using MATLAB Antenna Toolbox to evaluate the characteristics prior to the assembly [MATLAB source code](Code\Yagi_antenna_calc.m)
+The antenna was modeled using MATLAB Antenna Toolbox to evaluate the characteristics prior to the assembly [MATLAB source code](https://github.com/JRMY-ESP/435MHz_Yagi_Antenna/blob/b564cd985f1ddd64ca5c622a7865394a39201118/Code/Yagi_antenna_calc.m)
 
 ### Radiation Pattern
 ![image alt](https://github.com/JRMY-ESP/435MHz_Yagi_Antenna/blob/2f713a60622ee07aa368454bb1084e2eb61d2f49/Plots/3d_Pattern.png)
 
 ### Gain and Directivity
 ![Elevation_Pattern](https://github.com/JRMY-ESP/435MHz_Yagi_Antenna/blob/b564cd985f1ddd64ca5c622a7865394a39201118/Plots/Elevation_Pattern.png)
-![Azimuth_Geomerty](Plots\Azimuth_Pattern.png)
+![Azimuth_Geomerty](https://github.com/JRMY-ESP/435MHz_Yagi_Antenna/blob/b564cd985f1ddd64ca5c622a7865394a39201118/Plots/Azimuth_Pattern.png)
 
 ### Input Impedance 
-![Input_impedance](Plots\Input_Impedance.png)
-
+![Input_impedance](https://github.com/JRMY-ESP/435MHz_Yagi_Antenna/blob/b564cd985f1ddd64ca5c622a7865394a39201118/Plots/Input_Impedance.png)
 ## Physical Fabrication
 | Element | Calculated Length (mm) | Length (in) |
 |---|---:|---:|
