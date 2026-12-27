@@ -80,7 +80,7 @@ The fabricated antenna resonated at a frequency of approximately 456 MHz, result
 
 At 456 MHz, the antenna achieved an S11 magnitude of −16.42 dB, a VSWR of 1.331, and an input impedance of approximately 38.81 + j5.6 Ω. 
 
-Further adjustment of the element lengths is required to shift the resonant frequency 435Mhz, but in terms of results the antenna is preforming to an expected level.
+Further adjustments of the element lengths is required to shift the resonant frequency to 435Mhz, but in terms of results the antenna is preforming to an expected level.
 ### S11 Reflection Coefficent (dB)
 
 <p align="left">
