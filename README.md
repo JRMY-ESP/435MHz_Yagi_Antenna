@@ -104,9 +104,9 @@ Further adjustment of the element lengths is required to shift the resonant freq
 
 
 ## Future Improvements
-- Adjusting the driven element lenght to shift towards the 435Mhz resonant frequency
+- Adjusting the driven element length to shift towards the 435Mhz resonant frequency
 - Implement a 1:1 balun, and or a tunable capacitor to impedance match
-- Expirement with characterizing gain, front to back ratio, and radation power
+- Experiment with characterizing gain, front to back ratio, and radiation power
 
 ## References
 
